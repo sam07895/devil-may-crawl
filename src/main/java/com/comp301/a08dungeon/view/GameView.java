@@ -58,16 +58,16 @@ public class GameView implements FXComponent {
     controls.getStyleClass().add("controls");
 
     Button up = new Button("↑");
-    up.setOnAction(_ -> controller.moveUp());
+    up.setOnAction(e -> controller.moveUp());
 
     Button down = new Button("↓");
-    down.setOnAction(_ -> controller.moveDown());
+    down.setOnAction(e -> controller.moveDown());
 
     Button left = new Button("←");
-    left.setOnAction(_ -> controller.moveLeft());
+    left.setOnAction(e -> controller.moveLeft());
 
     Button right = new Button("→");
-    right.setOnAction(_ -> controller.moveRight());
+    right.setOnAction(e -> controller.moveRight());
 
     HBox horizontal = new HBox(left, right);
     horizontal.getStyleClass().add("controls-horizontal");

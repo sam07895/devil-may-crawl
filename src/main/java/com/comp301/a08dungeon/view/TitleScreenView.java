@@ -49,7 +49,7 @@ public class TitleScreenView implements FXComponent {
 
     Button button = new Button("Start Game");
     button.getStyleClass().add("titleScreen-button");
-    button.setOnAction(_ -> controller.startGame(hardMode));
+    button.setOnAction(e -> controller.startGame(hardMode));
 
     VBox difficulty = new VBox(10);
     difficulty.getChildren().addAll(button, hardModeToggle);
