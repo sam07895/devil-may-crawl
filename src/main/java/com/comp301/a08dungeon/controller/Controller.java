@@ -9,5 +9,5 @@ public interface Controller {
 
   void moveRight();
 
-  void startGame();
+  void startGame(boolean hardMode);
 }

@@ -1,9 +1,11 @@
 package com.comp301.a08dungeon.model;
 
+import com.comp301.a08dungeon.model.board.Board;
 import com.comp301.a08dungeon.model.board.Posn;
 import com.comp301.a08dungeon.model.pieces.Piece;
 
 public interface Model extends Subject {
+
   int getWidth();
 
   int getHeight();
@@ -19,7 +21,7 @@ public interface Model extends Subject {
   // Change status from IN_PROGRESS and END_GAME
   STATUS getStatus();
 
-  void startGame();
+  void startGame(boolean hardMode);
 
   void endGame();
 

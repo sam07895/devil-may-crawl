@@ -10,11 +10,11 @@ public class CollisionResult {
   }
 
   public int getPoints() {
-    return points;
+    return this.points;
   }
 
   public Result getResults() {
-    return res;
+    return this.res;
   }
 
   public enum Result {
