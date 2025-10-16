@@ -5,9 +5,6 @@ import com.comp301.a08dungeon.model.Model;
 import com.comp301.a08dungeon.model.Observer;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
-import javafx.scene.layout.Pane;
-import javafx.scene.layout.StackPane;
 
 public class View implements FXComponent, Observer {
   private final Controller controller;

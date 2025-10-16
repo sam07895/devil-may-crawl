@@ -7,6 +7,8 @@ import javafx.scene.Parent;
 import javafx.scene.control.Button;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.Label;
+import javafx.scene.image.Image;
+import javafx.scene.image.ImageView;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 
@@ -25,6 +27,12 @@ public class TitleScreenView implements FXComponent {
     StackPane titleScreen = new StackPane();
     titleScreen.getStyleClass().add("titleScreen");
 
+    ImageView background = new ImageView(new Image("images/background.png"));
+    background.setFitWidth(800);
+    background.setFitHeight(600);
+    background.setPreserveRatio(false);
+    titleScreen.getChildren().add(background);
+
     VBox content = new VBox(20);
     content.setAlignment(Pos.CENTER);
 
@@ -40,7 +48,7 @@ public class TitleScreenView implements FXComponent {
     Label name = new Label("By Samantha Espinosa");
     name.getStyleClass().add("titleScreen-name");
 
-    CheckBox hardModeToggle = new CheckBox("Enable Hard Mode");
+    CheckBox hardModeToggle = new CheckBox("Hard Mode");
     hardModeToggle.getStyleClass().add("check-box");
     hardModeToggle.setOnAction(
         e -> {
