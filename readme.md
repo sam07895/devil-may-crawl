@@ -28,9 +28,7 @@ Core features include:
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/efff4326-967c-4ad3-8ff0-9f8c8bb6ee52" width="450" alt="Main Menu">
-</p>
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/134066ab-169e-46ac-a42c-fe9918deb5ff" width="450" alt="Gameplay">
+  <img src="https://github.com/user-attachments/assets/efff4326-967c-4ad3-8ff0-9f8c8bb6ee52" width="45%" alt="Main Menu">
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/134066ab-169e-46ac-a42c-fe9918deb5ff" width="45%" alt="Gameplay">
 </p>
