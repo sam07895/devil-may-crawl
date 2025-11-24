@@ -23,6 +23,14 @@ Core features include:
 - **Modularity:** Every game piece (Hero, Enemy, Treasure, Wall, Exit, and a custom piece) implements shared interfaces for consistent behavior.  
 - **Clean architecture:** Clear separation between backend logic and frontend display for maintainability and scalability.
 
-<img width="598" height="622" alt="Main Menu" src="https://github.com/user-attachments/assets/efff4326-967c-4ad3-8ff0-9f8c8bb6ee52" />
+---
 
-<img width="599" height="624" alt="Gameplay" src="https://github.com/user-attachments/assets/134066ab-169e-46ac-a42c-fe9918deb5ff" />
+## 📸 Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/efff4326-967c-4ad3-8ff0-9f8c8bb6ee52" width="450" alt="Main Menu">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/134066ab-169e-46ac-a42c-fe9918deb5ff" width="450" alt="Gameplay">
+</p>
